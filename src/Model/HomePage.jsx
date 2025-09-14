@@ -112,11 +112,11 @@ function HomePage({ shops = defaultShops, carts = defaultCart, interval = 3000 }
               className="h-10 rounded-l-2xl p-4 bg-amber-50/80 text-black outline-none"
               placeholder="Search"
             />
-            <a href="" className="bg-amber-50/80 rounded-r-2xl h-10">
+            <a href="/page/search" className="bg-amber-50/80 rounded-r-2xl h-10">
               <img src={search} className="pt-2.5 pr-2 pl-1 w-8" alt="Search" />
             </a>
-            <a href="#" className="ml-2 bg-green-400 h-10 rounded-3xl">
-              <p className="px-4 pt-2 text-black font-bold">Sign In</p>
+            <a href="/page/login" className="ml-2 bg-green-400 h-10 rounded-3xl">
+              <p className="px-4 pt-2 text-black font-bold cursor-pointer select-none">Sign In</p>
             </a>
           </div>
         </div>
@@ -207,9 +207,11 @@ function HomePage({ shops = defaultShops, carts = defaultCart, interval = 3000 }
 
             {/* Orders section with horizontal slideshow */}
             <div className="relative rounded-2xl bg-white/15 backdrop-blur-lg border border-white/30 shadow-xl pt-5 pb-8 pr-2 h-48 pl-3 max-w-4xl w-[97%] mr-5 mb-5">
-              <div className="absolute top-0 left-0 z-20 flex flex-row rounded-2xl bg-white/15 hover:bg-blue-400/30 transition-colors duration-300 ease-in-out backdrop-blur-lg border border-white/30 shadow-xl h-10 w-44">
+              <a href="/page/order"
+                className="absolute top-0 left-0 z-20 flex flex-row rounded-2xl bg-white/15 hover:bg-blue-400/30 transition-colors duration-300 ease-in-out 
+                          backdrop-blur-lg border border-white/30 shadow-xl h-10 w-44 cursor-pointer select-none">
                 <span className="px-10 text-black text-[25px] font-bold">Orders</span>
-              </div>
+              </a>
 
               {/* Horizontal scroller with autoplay and hidden scrollbar */}
               <div
@@ -282,9 +284,10 @@ function HomePage({ shops = defaultShops, carts = defaultCart, interval = 3000 }
           </div>
           <div>
             <div className="relative rounded-2xl bg-white/15 backdrop-blur-lg border border-white/30 shadow-xl pt-5 pb-8 pr-2 h-48 pl-3 max-w-3xl w-[100%] ml-6 mt-5 mr-5 mb-5">
-              <div className="absolute top-0 left-0 z-20 flex flex-row rounded-2xl bg-white/15 hover:bg-blue-400/30 transition-colors duration-300 ease-in-out backdrop-blur-lg border border-white/30 shadow-xl h-10 w-44">
+              <a href="/page/cart"
+                className="absolute top-0 left-0 z-20 flex flex-row rounded-2xl bg-white/15 hover:bg-blue-400/30 transition-colors duration-300 ease-in-out backdrop-blur-lg border border-white/30 shadow-xl h-10 w-44">
                 <span className="px-10 text-black text-[25px] font-bold">Cart</span>
-              </div>
+              </a>
 
               {/* Horizontal scroller with autoplay and hidden scrollbar */}
               <div
